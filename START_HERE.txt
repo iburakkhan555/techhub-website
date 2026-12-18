@@ -1,0 +1,16 @@
+TECHHUB WEBSITE + BACK END — START HERE
+Student: Asad Karim
+Pearson Registration Number: 07577674
+
+1. Install Node.js LTS if it is not already installed.
+2. Open the TechHub_Website_Project folder in Visual Studio Code.
+3. Choose Terminal > New Terminal.
+4. Type: node -v
+5. Type: node server.js
+6. Keep the terminal open and visit: http://localhost:3000
+
+Do not use Live Server while testing the back-end forms.
+To view saved test enquiries, open a second terminal and run: node view-enquiries.js
+To stop the server, return to the server terminal and press Ctrl+C.
+
+Read BACKEND_SETUP_GUIDE.md for full instructions and limitations.

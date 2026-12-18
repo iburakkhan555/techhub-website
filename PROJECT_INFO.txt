@@ -1,0 +1,12 @@
+TECHHUB WEBSITE PROJECT
+Student: Asad Karim
+Pearson Registration Number: 07577674
+Unit 13: Website Design and Development
+
+Pages: index.html, about.html, products.html, product-details.html, services.html, blog.html, faq.html, contact.html, quote.html
+Stylesheet: css/style.css
+Front-end JavaScript: js/script.js
+Back end: server.js (Node.js built-in HTTP server)
+Enquiry storage: data/enquiries.json (created automatically)
+View local demo enquiries: node view-enquiries.js
+Setup guide: BACKEND_SETUP_GUIDE.md

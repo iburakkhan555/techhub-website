@@ -1,0 +1,34 @@
+TECHHUB PROJECT — AUTOMATED FILE-STRUCTURE CHECK
+Student: Asad Karim
+Pearson Registration Number: 07577674
+
+HTML pages found: 9 (assignment target: 7–10)
+Product photograph files found: 9
+Every HTML page has header, main, footer, external CSS and JavaScript: PASS
+Internal local file references: PASS
+Product detail route keys: PASS
+JavaScript syntax check (Node.js): PASS
+
+Missing local references:
+- None found
+
+Product detail links without matching JavaScript product data:
+- None found
+
+LIMITATION:
+This is a static file-structure check only. It does not replace manual browser testing,
+accessibility checks, performance testing, hosting/server tests or tutor assessment.
+Record only tests that have actually been performed on the user's computer.
+
+Overall static check: PASS
+
+
+BACK-END IMPLEMENTATION ADDED
+- Node.js built-in HTTP server: server.js
+- POST /api/enquiries validates and stores Contact and Quote submissions.
+- GET /api/health provides a local health check.
+- Enquiries are stored locally in data/enquiries.json.
+- view-enquiries.js displays saved records in the local terminal.
+- No third-party npm packages are required.
+
+The student must still run the server and complete the back-end test cases on their own computer.

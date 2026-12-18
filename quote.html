@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request information about TechHub products or IT services using the demonstration enquiry form.">
+  <meta name="theme-color" content="#102b49">
+  <title>Request a quote | TechHub</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="TechHub home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">Tech<span>Hub</span><small>TECHNOLOGY MADE ACCESSIBLE</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="products.html">Products</a><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="blog.html">Blog</a><a class="nav-link" href="faq.html">FAQ</a><a class="nav-link" href="contact.html">Contact</a>
+      <a class="btn btn-small nav-cta" href="quote.html">Request a Quote <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero"><div class="container page-hero-inner"><p class="eyebrow">TELL US WHAT YOU NEED</p><h1>Request a <span>quotation.</span></h1><p>Share a few details about the product or service you are interested in.</p><div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Request a quote</span></div></div></section>
+<section class="section"><div class="container quote-layout"><div><p class="eyebrow">A CLEAR STARTING POINT</p><h2>Help us understand <span>your requirements.</span></h2><p class="lead">The form below demonstrates how a customer could submit a product or service enquiry.</p><div class="quote-note"><strong>Before you submit</strong><p>Include the type of product or service, your intended use and any important requirements. Do not include passwords, payment card details or other sensitive information.</p></div><div class="quote-steps"><div><span>01</span><p>Tell us what you need.</p></div><div><span>02</span><p>Share relevant details.</p></div><div><span>03</span><p>Review the enquiry confirmation.</p></div></div></div>
+<form class="form-card demo-form" id="quote-form" novalidate><p class="eyebrow">QUOTE REQUEST</p><h2>Your details</h2><div class="form-row"><label for="quote-name">Full name *</label><input id="quote-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your name"></div><div class="form-row"><label for="quote-email">Email address *</label><input id="quote-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div><div class="form-row"><label for="quote-type">What are you interested in? *</label><select id="quote-type" name="type" required><option value="">Select a category</option><option>Laptop or computer</option><option>Accessories or networking</option><option>Repair or maintenance</option><option>IT consultancy</option><option>Other</option></select></div><div class="form-row"><label for="quote-budget">Estimated budget (optional)</label><select id="quote-budget" name="budget"><option value="">Choose a range</option><option>Under PKR 25,000</option><option>PKR 25,000–75,000</option><option>PKR 75,000–150,000</option><option>PKR 150,000+</option><option>Not sure yet</option></select></div><div class="form-row"><label for="quote-details">Requirements *</label><textarea id="quote-details" name="details" rows="5" required minlength="10" placeholder="Describe what you need..."></textarea></div><label class="checkbox-label"><input type="checkbox" id="quote-consent" required> I confirm that the information provided is suitable for this demonstration enquiry. *</label><button class="btn" type="submit">Submit quote request <span>↗</span></button><p class="form-feedback" role="status" aria-live="polite"></p><p class="form-note">Your quotation request is validated by the server and saved in the local TechHub demonstration data store.</p></form></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html"><span class="brand-mark">T</span><span class="brand-name">Tech<span>Hub</span><small>TECHNOLOGY MADE ACCESSIBLE</small></span></a>
+      <p>Practical technology, dependable products and friendly IT support for students, home users and growing businesses.</p>
+    </div>
+    <div><h3>Explore</h3><a href="about.html">About us</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="blog.html">Technology blog</a></div>
+    <div><h3>Help</h3><a href="faq.html">FAQs</a><a href="contact.html">Contact</a><a href="quote.html">Request a quote</a></div>
+    <div><h3>Get in touch</h3><p>Email: hello@techhub.example</p><p>Phone: +92 300 000 0000</p><p>Hours: Mon–Sat, 9:00–18:00</p></div>
+  </div>
+  <div class="container footer-bottom"><span>© <span data-year></span> TechHub. Academic website prototype.</span><span>Built with HTML5, CSS3 & JavaScript.</span></div>
+</footer>
+</body>
+</html>
